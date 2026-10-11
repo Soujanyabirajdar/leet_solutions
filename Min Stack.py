@@ -22,4 +22,4 @@ class MinStack:
         return self.stack[-1]
 
     def getMin(self) -> int:
-        return self.minStack[-1]
+        return self.minStack[-1] 
